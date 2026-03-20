@@ -1,0 +1,301 @@
+Machine,Issue,Date,Action
+Generator,Overheating,1/18/2026,Seal replaced
+CNC Machine,Vibration,1/1/2026,Electrical inspection done
+Pump,Vibration,2/15/2026,Seal replaced
+CNC Machine,Voltage Fluctuation,1/31/2026,Electrical inspection done
+CNC Machine,Voltage Fluctuation,2/26/2026,Bolt tightened
+Generator,Noise Issue,1/9/2026,Lubrication applied
+Compressor,Noise Issue,2/5/2026,Bearing replaced
+CNC Machine,Vibration,2/27/2026,Electrical inspection done
+Generator,Voltage Fluctuation,2/18/2026,Cooling system checked
+Generator,Oil Leakage,1/6/2026,Seal replaced
+CNC Machine,Noise Issue,2/6/2026,Bearing replaced
+CNC Machine,Overheating,1/6/2026,Bolt tightened
+CNC Machine,Noise Issue,1/7/2026,Bearing replaced
+Compressor,Oil Leakage,2/11/2026,Lubrication applied
+Hydraulic Press,Oil Leakage,1/18/2026,Electrical inspection done
+Compressor,Noise Issue,2/20/2026,Cooling system checked
+Conveyor Motor,Overheating,1/9/2026,Seal replaced
+Compressor,Voltage Fluctuation,2/13/2026,Electrical inspection done
+Pump,Oil Leakage,2/15/2026,Electrical inspection done
+Hydraulic Press,Noise Issue,1/26/2026,Lubrication applied
+Conveyor Motor,Bearing Failure,1/5/2026,Cooling system checked
+Conveyor Motor,Bearing Failure,1/27/2026,Bearing replaced
+Generator,Bearing Failure,2/18/2026,Seal replaced
+Compressor,Vibration,2/21/2026,Seal replaced
+Pump,Voltage Fluctuation,2/1/2026,Lubrication applied
+Conveyor Motor,Vibration,1/16/2026,Cooling system checked
+CNC Machine,Voltage Fluctuation,2/17/2026,Bearing replaced
+Generator,Vibration,1/15/2026,Bolt tightened
+Hydraulic Press,Oil Leakage,2/9/2026,Bearing replaced
+Compressor,Vibration,2/12/2026,Bearing replaced
+Generator,Voltage Fluctuation,1/22/2026,Bolt tightened
+CNC Machine,Bearing Failure,1/30/2026,Seal replaced
+Pump,Noise Issue,2/18/2026,Seal replaced
+Compressor,Noise Issue,1/7/2026,Lubrication applied
+Conveyor Motor,Oil Leakage,1/2/2026,Bolt tightened
+Conveyor Motor,Voltage Fluctuation,1/3/2026,Cooling system checked
+Compressor,Noise Issue,1/26/2026,Bolt tightened
+CNC Machine,Vibration,1/9/2026,Electrical inspection done
+Compressor,Vibration,1/13/2026,Seal replaced
+CNC Machine,Overheating,2/17/2026,Bearing replaced
+Conveyor Motor,Oil Leakage,2/15/2026,Cooling system checked
+Generator,Voltage Fluctuation,2/12/2026,Cooling system checked
+Conveyor Motor,Bearing Failure,2/14/2026,Lubrication applied
+Generator,Vibration,2/6/2026,Bearing replaced
+Hydraulic Press,Bearing Failure,2/28/2026,Lubrication applied
+Pump,Vibration,1/19/2026,Bearing replaced
+Hydraulic Press,Noise Issue,2/4/2026,Seal replaced
+Pump,Voltage Fluctuation,2/25/2026,Bolt tightened
+Compressor,Voltage Fluctuation,2/28/2026,Bolt tightened
+Generator,Overheating,1/2/2026,Bolt tightened
+Conveyor Motor,Voltage Fluctuation,1/23/2026,Bearing replaced
+Generator,Voltage Fluctuation,1/11/2026,Bolt tightened
+Hydraulic Press,Overheating,1/21/2026,Bearing replaced
+Generator,Noise Issue,1/2/2026,Bearing replaced
+Hydraulic Press,Noise Issue,1/20/2026,Lubrication applied
+CNC Machine,Bearing Failure,1/9/2026,Electrical inspection done
+CNC Machine,Vibration,2/3/2026,Seal replaced
+Generator,Voltage Fluctuation,1/5/2026,Cooling system checked
+Pump,Oil Leakage,2/24/2026,Electrical inspection done
+Generator,Overheating,1/27/2026,Cooling system checked
+Generator,Bearing Failure,1/21/2026,Lubrication applied
+Compressor,Noise Issue,2/4/2026,Seal replaced
+Generator,Oil Leakage,1/30/2026,Bolt tightened
+Hydraulic Press,Vibration,2/25/2026,Lubrication applied
+Generator,Overheating,1/31/2026,Electrical inspection done
+Hydraulic Press,Voltage Fluctuation,1/6/2026,Lubrication applied
+Generator,Oil Leakage,2/1/2026,Lubrication applied
+Conveyor Motor,Noise Issue,1/19/2026,Cooling system checked
+Conveyor Motor,Voltage Fluctuation,1/2/2026,Lubrication applied
+Conveyor Motor,Overheating,1/5/2026,Seal replaced
+Pump,Overheating,2/9/2026,Cooling system checked
+CNC Machine,Oil Leakage,2/17/2026,Bolt tightened
+CNC Machine,Voltage Fluctuation,1/3/2026,Bolt tightened
+Compressor,Noise Issue,2/13/2026,Seal replaced
+Pump,Bearing Failure,2/20/2026,Bearing replaced
+Conveyor Motor,Overheating,2/4/2026,Electrical inspection done
+CNC Machine,Oil Leakage,1/20/2026,Seal replaced
+CNC Machine,Vibration,1/6/2026,Seal replaced
+Conveyor Motor,Overheating,1/30/2026,Bolt tightened
+Generator,Noise Issue,2/28/2026,Electrical inspection done
+Pump,Oil Leakage,2/4/2026,Cooling system checked
+Generator,Noise Issue,1/30/2026,Electrical inspection done
+Conveyor Motor,Noise Issue,2/1/2026,Seal replaced
+CNC Machine,Oil Leakage,1/30/2026,Lubrication applied
+Conveyor Motor,Overheating,1/2/2026,Bearing replaced
+Hydraulic Press,Bearing Failure,2/1/2026,Bolt tightened
+Generator,Noise Issue,1/28/2026,Bearing replaced
+Pump,Oil Leakage,2/8/2026,Cooling system checked
+Compressor,Bearing Failure,1/18/2026,Bearing replaced
+Hydraulic Press,Vibration,1/31/2026,Seal replaced
+Generator,Voltage Fluctuation,1/13/2026,Seal replaced
+Generator,Bearing Failure,2/8/2026,Cooling system checked
+Generator,Overheating,1/8/2026,Electrical inspection done
+Pump,Voltage Fluctuation,3/2/2026,Bolt tightened
+Hydraulic Press,Overheating,1/13/2026,Bolt tightened
+CNC Machine,Noise Issue,3/2/2026,Bolt tightened
+Generator,Overheating,1/1/2026,Seal replaced
+Generator,Noise Issue,2/6/2026,Bolt tightened
+Generator,Bearing Failure,1/5/2026,Electrical inspection done
+Pump,Vibration,1/16/2026,Electrical inspection done
+Generator,Bearing Failure,1/26/2026,Seal replaced
+CNC Machine,Bearing Failure,2/1/2026,Electrical inspection done
+Hydraulic Press,Bearing Failure,1/29/2026,Bearing replaced
+Generator,Noise Issue,1/10/2026,Lubrication applied
+Generator,Vibration,2/8/2026,Electrical inspection done
+CNC Machine,Oil Leakage,1/10/2026,Bearing replaced
+Pump,Vibration,2/21/2026,Bolt tightened
+CNC Machine,Oil Leakage,2/13/2026,Seal replaced
+Conveyor Motor,Voltage Fluctuation,2/28/2026,Electrical inspection done
+Hydraulic Press,Overheating,2/5/2026,Bolt tightened
+Pump,Overheating,2/22/2026,Bearing replaced
+Pump,Vibration,1/12/2026,Bolt tightened
+Conveyor Motor,Noise Issue,2/13/2026,Bolt tightened
+Compressor,Vibration,1/14/2026,Electrical inspection done
+Pump,Oil Leakage,1/30/2026,Lubrication applied
+Conveyor Motor,Voltage Fluctuation,1/1/2026,Cooling system checked
+Compressor,Voltage Fluctuation,1/15/2026,Electrical inspection done
+Compressor,Noise Issue,1/15/2026,Bolt tightened
+Pump,Voltage Fluctuation,2/17/2026,Lubrication applied
+Pump,Vibration,1/21/2026,Bearing replaced
+Generator,Overheating,1/18/2026,Seal replaced
+CNC Machine,Vibration,1/1/2026,Electrical inspection done
+Pump,Vibration,2/15/2026,Seal replaced
+CNC Machine,Voltage Fluctuation,1/31/2026,Electrical inspection done
+CNC Machine,Voltage Fluctuation,2/26/2026,Bolt tightened
+Generator,Noise Issue,1/9/2026,Lubrication applied
+Compressor,Noise Issue,2/5/2026,Bearing replaced
+CNC Machine,Vibration,2/27/2026,Electrical inspection done
+Generator,Voltage Fluctuation,2/18/2026,Cooling system checked
+Generator,Oil Leakage,1/6/2026,Seal replaced
+CNC Machine,Noise Issue,2/6/2026,Bearing replaced
+CNC Machine,Overheating,1/6/2026,Bolt tightened
+CNC Machine,Noise Issue,1/7/2026,Bearing replaced
+Compressor,Oil Leakage,2/11/2026,Lubrication applied
+Hydraulic Press,Oil Leakage,1/18/2026,Electrical inspection done
+Compressor,Noise Issue,2/20/2026,Cooling system checked
+Conveyor Motor,Overheating,1/9/2026,Seal replaced
+Compressor,Voltage Fluctuation,2/13/2026,Electrical inspection done
+Pump,Oil Leakage,2/15/2026,Electrical inspection done
+Hydraulic Press,Noise Issue,1/26/2026,Lubrication applied
+Conveyor Motor,Bearing Failure,1/5/2026,Cooling system checked
+Conveyor Motor,Bearing Failure,1/27/2026,Bearing replaced
+Generator,Bearing Failure,2/18/2026,Seal replaced
+Compressor,Vibration,2/21/2026,Seal replaced
+Pump,Voltage Fluctuation,2/1/2026,Lubrication applied
+Conveyor Motor,Vibration,1/16/2026,Cooling system checked
+CNC Machine,Voltage Fluctuation,2/17/2026,Bearing replaced
+Generator,Vibration,1/15/2026,Bolt tightened
+Hydraulic Press,Oil Leakage,2/9/2026,Bearing replaced
+Compressor,Vibration,2/12/2026,Bearing replaced
+Generator,Voltage Fluctuation,1/22/2026,Bolt tightened
+CNC Machine,Bearing Failure,1/30/2026,Seal replaced
+Pump,Noise Issue,2/18/2026,Seal replaced
+Compressor,Noise Issue,1/7/2026,Lubrication applied
+Conveyor Motor,Oil Leakage,1/2/2026,Bolt tightened
+Conveyor Motor,Voltage Fluctuation,1/3/2026,Cooling system checked
+Compressor,Noise Issue,1/26/2026,Bolt tightened
+CNC Machine,Vibration,1/9/2026,Electrical inspection done
+Compressor,Vibration,1/13/2026,Seal replaced
+CNC Machine,Overheating,2/17/2026,Bearing replaced
+Conveyor Motor,Oil Leakage,2/15/2026,Cooling system checked
+Generator,Voltage Fluctuation,2/12/2026,Cooling system checked
+Conveyor Motor,Bearing Failure,2/14/2026,Lubrication applied
+Generator,Vibration,2/6/2026,Bearing replaced
+Hydraulic Press,Bearing Failure,2/28/2026,Lubrication applied
+Pump,Vibration,1/19/2026,Bearing replaced
+Hydraulic Press,Noise Issue,2/4/2026,Seal replaced
+Pump,Voltage Fluctuation,2/25/2026,Bolt tightened
+Compressor,Voltage Fluctuation,2/28/2026,Bolt tightened
+Generator,Overheating,1/2/2026,Bolt tightened
+Conveyor Motor,Voltage Fluctuation,1/23/2026,Bearing replaced
+Generator,Voltage Fluctuation,1/11/2026,Bolt tightened
+Hydraulic Press,Overheating,1/21/2026,Bearing replaced
+Generator,Noise Issue,1/2/2026,Bearing replaced
+Hydraulic Press,Noise Issue,1/20/2026,Lubrication applied
+CNC Machine,Bearing Failure,1/9/2026,Electrical inspection done
+CNC Machine,Vibration,2/3/2026,Seal replaced
+Generator,Voltage Fluctuation,1/5/2026,Cooling system checked
+Pump,Oil Leakage,2/24/2026,Electrical inspection done
+Generator,Overheating,1/27/2026,Cooling system checked
+Generator,Bearing Failure,1/21/2026,Lubrication applied
+Compressor,Noise Issue,2/4/2026,Seal replaced
+Generator,Oil Leakage,1/30/2026,Bolt tightened
+Hydraulic Press,Vibration,2/25/2026,Lubrication applied
+Generator,Overheating,1/31/2026,Electrical inspection done
+Hydraulic Press,Voltage Fluctuation,1/6/2026,Lubrication applied
+Generator,Oil Leakage,2/1/2026,Lubrication applied
+Conveyor Motor,Noise Issue,1/19/2026,Cooling system checked
+Conveyor Motor,Voltage Fluctuation,1/2/2026,Lubrication applied
+Conveyor Motor,Overheating,1/5/2026,Seal replaced
+Pump,Overheating,2/9/2026,Cooling system checked
+CNC Machine,Oil Leakage,2/17/2026,Bolt tightened
+CNC Machine,Voltage Fluctuation,1/3/2026,Bolt tightened
+Compressor,Noise Issue,2/13/2026,Seal replaced
+Pump,Bearing Failure,2/20/2026,Bearing replaced
+Conveyor Motor,Overheating,2/4/2026,Electrical inspection done
+CNC Machine,Oil Leakage,1/20/2026,Seal replaced
+CNC Machine,Vibration,1/6/2026,Seal replaced
+Conveyor Motor,Overheating,1/30/2026,Bolt tightened
+Generator,Noise Issue,2/28/2026,Electrical inspection done
+Pump,Oil Leakage,2/4/2026,Cooling system checked
+Generator,Noise Issue,1/30/2026,Electrical inspection done
+Conveyor Motor,Noise Issue,2/1/2026,Seal replaced
+CNC Machine,Oil Leakage,1/30/2026,Lubrication applied
+Conveyor Motor,Overheating,1/2/2026,Bearing replaced
+Hydraulic Press,Bearing Failure,2/1/2026,Bolt tightened
+Generator,Noise Issue,1/28/2026,Bearing replaced
+Pump,Oil Leakage,2/8/2026,Cooling system checked
+Compressor,Bearing Failure,1/18/2026,Bearing replaced
+Hydraulic Press,Vibration,1/31/2026,Seal replaced
+Generator,Voltage Fluctuation,1/13/2026,Seal replaced
+Generator,Bearing Failure,2/8/2026,Cooling system checked
+Generator,Overheating,1/8/2026,Electrical inspection done
+Pump,Voltage Fluctuation,3/2/2026,Bolt tightened
+Hydraulic Press,Overheating,1/13/2026,Bolt tightened
+CNC Machine,Noise Issue,3/2/2026,Bolt tightened
+Generator,Overheating,1/1/2026,Seal replaced
+Generator,Noise Issue,2/6/2026,Bolt tightened
+Generator,Bearing Failure,1/5/2026,Electrical inspection done
+Pump,Vibration,1/16/2026,Electrical inspection done
+Generator,Bearing Failure,1/26/2026,Seal replaced
+CNC Machine,Bearing Failure,2/1/2026,Electrical inspection done
+Hydraulic Press,Bearing Failure,1/29/2026,Bearing replaced
+Generator,Noise Issue,1/10/2026,Lubrication applied
+Generator,Vibration,2/8/2026,Electrical inspection done
+CNC Machine,Oil Leakage,1/10/2026,Bearing replaced
+Pump,Vibration,2/21/2026,Bolt tightened
+CNC Machine,Oil Leakage,2/13/2026,Seal replaced
+Conveyor Motor,Voltage Fluctuation,2/28/2026,Electrical inspection done
+Hydraulic Press,Overheating,2/5/2026,Bolt tightened
+Pump,Overheating,2/22/2026,Bearing replaced
+Pump,Vibration,1/12/2026,Bolt tightened
+Conveyor Motor,Noise Issue,2/13/2026,Bolt tightened
+Compressor,Vibration,1/14/2026,Electrical inspection done
+Pump,Oil Leakage,1/30/2026,Lubrication applied
+Conveyor Motor,Voltage Fluctuation,1/1/2026,Cooling system checked
+Compressor,Voltage Fluctuation,1/15/2026,Electrical inspection done
+Compressor,Noise Issue,1/15/2026,Bolt tightened
+Pump,Voltage Fluctuation,2/17/2026,Lubrication applied
+Pump,Vibration,1/21/2026,Bearing replaced
+Generator,Overheating,1/18/2026,Seal replaced
+CNC Machine,Vibration,1/1/2026,Electrical inspection done
+Pump,Vibration,2/15/2026,Seal replaced
+CNC Machine,Voltage Fluctuation,1/31/2026,Electrical inspection done
+CNC Machine,Voltage Fluctuation,2/26/2026,Bolt tightened
+Generator,Noise Issue,1/9/2026,Lubrication applied
+Compressor,Noise Issue,2/5/2026,Bearing replaced
+CNC Machine,Vibration,2/27/2026,Electrical inspection done
+Generator,Voltage Fluctuation,2/18/2026,Cooling system checked
+Generator,Oil Leakage,1/6/2026,Seal replaced
+CNC Machine,Noise Issue,2/6/2026,Bearing replaced
+CNC Machine,Overheating,1/6/2026,Bolt tightened
+CNC Machine,Noise Issue,1/7/2026,Bearing replaced
+Compressor,Oil Leakage,2/11/2026,Lubrication applied
+Hydraulic Press,Oil Leakage,1/18/2026,Electrical inspection done
+Compressor,Noise Issue,2/20/2026,Cooling system checked
+Conveyor Motor,Overheating,1/9/2026,Seal replaced
+Compressor,Voltage Fluctuation,2/13/2026,Electrical inspection done
+Pump,Oil Leakage,2/15/2026,Electrical inspection done
+Hydraulic Press,Noise Issue,1/26/2026,Lubrication applied
+Conveyor Motor,Bearing Failure,1/5/2026,Cooling system checked
+Conveyor Motor,Bearing Failure,1/27/2026,Bearing replaced
+Generator,Bearing Failure,2/18/2026,Seal replaced
+Compressor,Vibration,2/21/2026,Seal replaced
+Pump,Voltage Fluctuation,2/1/2026,Lubrication applied
+Conveyor Motor,Vibration,1/16/2026,Cooling system checked
+CNC Machine,Voltage Fluctuation,2/17/2026,Bearing replaced
+Generator,Vibration,1/15/2026,Bolt tightened
+Hydraulic Press,Oil Leakage,2/9/2026,Bearing replaced
+Compressor,Vibration,2/12/2026,Bearing replaced
+Generator,Voltage Fluctuation,1/22/2026,Bolt tightened
+CNC Machine,Bearing Failure,1/30/2026,Seal replaced
+Pump,Noise Issue,2/18/2026,Seal replaced
+Compressor,Noise Issue,1/7/2026,Lubrication applied
+Conveyor Motor,Oil Leakage,1/2/2026,Bolt tightened
+Conveyor Motor,Voltage Fluctuation,1/3/2026,Cooling system checked
+Compressor,Noise Issue,1/26/2026,Bolt tightened
+CNC Machine,Vibration,1/9/2026,Electrical inspection done
+Compressor,Vibration,1/13/2026,Seal replaced
+CNC Machine,Overheating,2/17/2026,Bearing replaced
+Conveyor Motor,Oil Leakage,2/15/2026,Cooling system checked
+Generator,Voltage Fluctuation,2/12/2026,Cooling system checked
+Conveyor Motor,Bearing Failure,2/14/2026,Lubrication applied
+Generator,Vibration,2/6/2026,Bearing replaced
+Hydraulic Press,Bearing Failure,2/28/2026,Lubrication applied
+Pump,Vibration,1/19/2026,Bearing replaced
+Hydraulic Press,Noise Issue,2/4/2026,Seal replaced
+Pump,Voltage Fluctuation,2/25/2026,Bolt tightened
+Compressor,Voltage Fluctuation,2/28/2026,Bolt tightened
+Generator,Overheating,1/2/2026,Bolt tightened
+Conveyor Motor,Voltage Fluctuation,1/23/2026,Bearing replaced
+Generator,Voltage Fluctuation,1/11/2026,Bolt tightened
+Hydraulic Press,Overheating,1/21/2026,Bearing replaced
+Generator,Noise Issue,1/2/2026,Bearing replaced
+Hydraulic Press,Noise Issue,1/20/2026,Lubrication applied
+CNC Machine,Bearing Failure,1/9/2026,Electrical inspection done
+CNC Machine,Vibration,2/3/2026,Seal replaced
+Generator,Voltage Fluctuation,1/5/2026,Cooling system checked
+Pump,Oil Leakage,2/24/2026,Electrical inspection done
+Generator,Overheating,1/27/2026,Cooling system checked
